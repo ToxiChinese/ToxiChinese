@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trình biên soạn giáo trình tiếng Trung</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Trình biên soạn giáo trình tiếng Trung</h1>
+    <div class="actions">
+      <button id="newDoc">Tài liệu mới</button>
+      <button id="saveDraft">Lưu nháp</button>
+      <button id="exportBtn">Xuất .txt</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <h2>Thông tin bài học</h2>
+      <label>Chủ đề
+        <input id="topic" type="text" placeholder="Ví dụ: Giao tiếp tại nhà hàng" />
+      </label>
+      <label>Mục tiêu học tập
+        <textarea id="goals" rows="4" placeholder="Mô tả kỹ năng/ngữ pháp cần đạt"></textarea>
+      </label>
+      <label>Từ vựng trọng tâm
+        <textarea id="vocab" rows="6" placeholder="汉字 - pinyin - nghĩa"></textarea>
+      </label>
+      <label>Mẫu câu
+        <textarea id="patterns" rows="5" placeholder="Ví dụ: 请问... 可以...吗？"></textarea>
+      </label>
+    </aside>
+
+    <section class="editor-wrap">
+      <h2>Nội dung giáo trình</h2>
+      <div class="toolbar">
+        <button data-cmd="bold"><b>B</b></button>
+        <button data-cmd="italic"><i>I</i></button>
+        <button data-cmd="insertUnorderedList">• Danh sách</button>
+        <button data-cmd="insertOrderedList">1. Danh sách</button>
+      </div>
+      <div id="editor" class="editor" contenteditable="true">
+        <h3>Bài 1: Xin chào và giới thiệu bản thân</h3>
+        <p>Nhập nội dung bài giảng tại đây...</p>
+      </div>
+    </section>
+
+    <aside class="panel preview">
+      <h2>Xem nhanh</h2>
+      <article id="previewPane"></article>
+    </aside>
+  </main>
+
+  <footer>
+    <small>Được thiết kế để biên soạn giáo trình tiếng Trung theo từng bài học.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
